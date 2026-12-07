@@ -1,5 +1,70 @@
 [
   {
+    "slug": "breguet-lady-marine",
+    "brand": "Breguet",
+    "model": "Lady Marine ",
+    "reference": "8400BA",
+    "year": "Circa 1998",
+    "condition": "Très bon ",
+    "price": "8000",
+    "image": "/montre/breguet-lady-marine/img_0612.jpg",
+    "images": [
+      "/montre/breguet-lady-marine/img_0612.jpg",
+      "/montre/breguet-lady-marine/img_0625.jpeg",
+      "/montre/breguet-lady-marine/img_0616.jpg",
+      "/montre/breguet-lady-marine/img_0615.jpg",
+      "/montre/breguet-lady-marine/img_0614.jpg"
+    ],
+    "intro": "Lancée en 1990 et dessinée par Jörg Hysek, également créateur de la célèbre Vacheron Constantin 222, la collection Marine marque un tournant dans l’histoire de Breguet.\n\nElle rend hommage à Abraham-Louis Breguet, nommé Horloger de la Marine royale par Louis XVIII en 1815. Cette référence 8400BA en constitue une version féminine particulièrement élégante, avec ses proportions de seulement 25 mm.",
+    "description": "Cette Lady Marine de première génération présente un boîtier en or jaune 18 carats à carrure cannelée, un cadran argenté guilloché, des chiffres romains et les emblématiques aiguilles Breguet en acier bleui.\n\nMalgré ses dimensions contenues, elle accueille un mouvement mécanique à remontage automatique avec seconde centrale et indication de la date à 6 heures.\n\nUn bel exemple du travail de Jörg Hysek, associant l’identité classique de Breguet à une architecture plus sportive.\n\nCet exemplaire est présenté dans un excellent état de conservation et conserve sa boucle déployante d’origine en or jaune 18 carats.",
+    "specs": [
+      {
+        "key": "Marque ",
+        "value": "Bréguet "
+      },
+      {
+        "key": "Model",
+        "value": "Lady Marine"
+      },
+      {
+        "key": "Référence ",
+        "value": "8400ba"
+      },
+      {
+        "key": "Année ",
+        "value": "Circa 1998"
+      },
+      {
+        "key": "Boîtier ",
+        "value": "18k or jaune "
+      },
+      {
+        "key": "Diamètre ",
+        "value": "26mm"
+      },
+      {
+        "key": "Mouvement ",
+        "value": "Automatic"
+      },
+      {
+        "key": "Calibre ",
+        "value": "Bréguet 552"
+      },
+      {
+        "key": "Boucle ",
+        "value": "Déployant en or 18k signé Breguet "
+      },
+      {
+        "key": "Condition ",
+        "value": "Tres  bonne "
+      },
+      {
+        "key": "Garantie",
+        "value": "6 mois "
+      }
+    ]
+  },
+  {
     "slug": "rolex-31mm-candy-pink",
     "brand": "Rolex ",
     "model": "31mm Candy Pink",
