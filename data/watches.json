@@ -65,21 +65,430 @@
     ]
   },
   {
-    "slug": "rolex-31mm-candy-pink",
-    "brand": "Rolex ",
-    "model": "31mm Candy Pink",
-    "reference": "277200",
-    "year": "2026",
-    "condition": "Neuf ",
-    "price": "8600€",
-    "image": "/montre/ajout-mw4vku5g/img_0112.jpg",
+    "slug": "cartier-mini-baignoire-casque-dor-2369",
+    "brand": "Cartier",
+    "model": "Mini Baignoire Casque d'Or",
+    "reference": "Mini Baignoire Casque d'Or",
+    "year": {
+      "fr": "",
+      "en": ""
+    },
+    "condition": {
+      "fr": "",
+      "en": ""
+    },
+    "price": "14 200 €",
+    "image": "/montre/europa/1.jpeg",
     "images": [
-      "/montre/ajout-mw4vku5g/img_0112.jpg"
+      "/montre/europa/1.jpeg",
+      "/montre/europa/2.jpeg",
+      "/montre/europa/3.jpeg",
+      "/montre/europa/4.jpeg",
+      "/montre/europa/5.jpeg"
     ],
-    "intro": "",
-    "description": "",
-    "specs": [],
-    "sold": true
+    "intro": {
+      "fr": "Cette Cartier Mini Baignoire référence 2369 se distingue par sa réalisation intégrale en or blanc 18 carats, une configuration moins courante que les versions en or jaune. Son bracelet intégré, dit « Casque d'Or », prolonge les lignes ovales du boîtier de 18 mm et donne à cette pièce une véritable dimension joaillière.",
+      "en": "This Cartier Mini Baignoire reference 2369 stands apart through its execution entirely in 18-carat white gold, a less common configuration than the yellow gold versions. Its integrated bracelet, known as \"Casque d'Or\", extends the oval lines of the 18 mm case and gives the piece a genuinely jewellery-like dimension."
+    },
+    "description": {
+      "fr": "Le cadran blanc à chiffres romains est accompagné des traditionnelles aiguilles en acier bleui de Cartier. Équipée d'un mouvement à quartz, cette Mini Baignoire illustre l'approche de Cartier, où la montre se porte autant comme un bijou que comme un instrument de mesure du temps.",
+      "en": "The white dial with Roman numerals is paired with Cartier's traditional blued steel hands. Fitted with a quartz movement, this Mini Baignoire illustrates Cartier's approach, where a watch is worn as much as a piece of jewellery as an instrument for measuring time."
+    },
+    "specs": [
+      {
+        "key": {
+          "fr": "Maison",
+          "en": "Maison"
+        },
+        "value": "Cartier"
+      },
+      {
+        "key": {
+          "fr": "Modèle",
+          "en": "Model"
+        },
+        "value": "Mini Baignoire"
+      },
+      {
+        "key": {
+          "fr": "Référence",
+          "en": "Reference"
+        },
+        "value": "2369"
+      },
+      {
+        "key": {
+          "fr": "Boîtier",
+          "en": "Case"
+        },
+        "value": {
+          "fr": "Or blanc 18 carats",
+          "en": "18-carat white gold"
+        }
+      },
+      {
+        "key": {
+          "fr": "Dimensions boîtier",
+          "en": "Case dimensions"
+        },
+        "value": "18 × 25 mm"
+      },
+      {
+        "key": {
+          "fr": "Mouvement",
+          "en": "Movement"
+        },
+        "value": {
+          "fr": "Quartz",
+          "en": "Quartz"
+        }
+      },
+      {
+        "key": {
+          "fr": "Cadran",
+          "en": "Dial"
+        },
+        "value": {
+          "fr": "Blanc, chiffres romains",
+          "en": "White, Roman numerals"
+        }
+      },
+      {
+        "key": {
+          "fr": "Aiguilles",
+          "en": "Hands"
+        },
+        "value": {
+          "fr": "Acier bleui",
+          "en": "Blued steel"
+        }
+      },
+      {
+        "key": {
+          "fr": "Bracelet",
+          "en": "Bracelet"
+        },
+        "value": {
+          "fr": "Intégré en or blanc 18 carats, dit « Casque d'Or »",
+          "en": "Integrated 18-carat white gold, known as \"Casque d'Or\""
+        }
+      },
+      {
+        "key": {
+          "fr": "Fermoir",
+          "en": "Clasp"
+        },
+        "value": {
+          "fr": "Déployant dissimulé",
+          "en": "Concealed deployant"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "rolex-submariner-124060",
+    "brand": "Rolex",
+    "model": "Submariner 124060",
+    "reference": "Submariner 124060",
+    "year": {
+      "fr": "Juin 2026",
+      "en": "June 2026"
+    },
+    "condition": {
+      "fr": "",
+      "en": ""
+    },
+    "price": "12 200 €",
+    "image": "/montre/twins/5.jpeg",
+    "images": [
+      "/montre/twins/5.jpeg",
+      "/montre/twins/1.jpeg",
+      "/montre/twins/2.jpeg",
+      "/montre/twins/3.jpeg",
+      "/montre/twins/4.jpeg",
+      "/montre/twins/6.jpeg",
+      "/montre/twins/7.jpeg"
+    ],
+    "intro": {
+      "fr": "Introduite en 2020, la Rolex Submariner 124060 représente la dernière génération de la Submariner sans date. Elle se distingue de la précédente référence 114060 par un boîtier porté à 41 mm, des cornes affinées et un bracelet Oyster aux proportions retravaillées. Elle conserve son cadran noir sans date, ses index Chromalight et sa lunette tournante en céramique Cerachrom noire.",
+      "en": "Introduced in 2020, the Rolex Submariner 124060 represents the latest generation of the no-date Submariner. It differs from the previous 114060 reference with a case taken to 41 mm, slimmer lugs and an Oyster bracelet of reworked proportions. It retains its black no-date dial, Chromalight indexes and black Cerachrom ceramic rotating bezel."
+    },
+    "description": {
+      "fr": "Cette génération accueille également le calibre manufacture 3230, équipé de l'échappement Chronergy, offrant une réserve de marche portée à 70 heures. Un ensemble d'évolutions techniques et esthétiques qui modernise la Submariner tout en préservant les codes historiques du modèle. Exemplaire daté de juin 2026, sous garantie internationale Rolex jusqu'en juin 2031.",
+      "en": "This generation also houses the in-house calibre 3230, fitted with the Chronergy escapement, offering a power reserve extended to 70 hours. A set of technical and aesthetic evolutions that modernises the Submariner while preserving the model's historical codes. This example is dated June 2026, under Rolex international warranty until June 2031."
+    },
+    "specs": [
+      {
+        "key": {
+          "fr": "Maison",
+          "en": "Maison"
+        },
+        "value": "Rolex"
+      },
+      {
+        "key": {
+          "fr": "Modèle",
+          "en": "Model"
+        },
+        "value": "Submariner"
+      },
+      {
+        "key": {
+          "fr": "Référence",
+          "en": "Reference"
+        },
+        "value": "124060"
+      },
+      {
+        "key": {
+          "fr": "Date",
+          "en": "Date"
+        },
+        "value": {
+          "fr": "Juin 2026",
+          "en": "June 2026"
+        }
+      },
+      {
+        "key": {
+          "fr": "Boîtier",
+          "en": "Case"
+        },
+        "value": {
+          "fr": "Acier Oystersteel, 41 mm",
+          "en": "Oystersteel, 41 mm"
+        }
+      },
+      {
+        "key": {
+          "fr": "Cadran",
+          "en": "Dial"
+        },
+        "value": {
+          "fr": "Noir, index Chromalight",
+          "en": "Black, Chromalight indexes"
+        }
+      },
+      {
+        "key": {
+          "fr": "Lunette",
+          "en": "Bezel"
+        },
+        "value": {
+          "fr": "Tournante unidirectionnelle, Cerachrom noire",
+          "en": "Unidirectional rotating, black Cerachrom"
+        }
+      },
+      {
+        "key": {
+          "fr": "Mouvement",
+          "en": "Movement"
+        },
+        "value": {
+          "fr": "Automatique, calibre Rolex 3230",
+          "en": "Automatic, Rolex calibre 3230"
+        }
+      },
+      {
+        "key": {
+          "fr": "Réserve de marche",
+          "en": "Power reserve"
+        },
+        "value": {
+          "fr": "70 heures",
+          "en": "70 hours"
+        }
+      },
+      {
+        "key": {
+          "fr": "Bracelet",
+          "en": "Bracelet"
+        },
+        "value": {
+          "fr": "Oyster en acier, fermoir Oysterlock avec extension Glidelock",
+          "en": "Steel Oyster, Oysterlock clasp with Glidelock extension"
+        }
+      },
+      {
+        "key": {
+          "fr": "Verre",
+          "en": "Crystal"
+        },
+        "value": {
+          "fr": "Saphir",
+          "en": "Sapphire"
+        }
+      },
+      {
+        "key": {
+          "fr": "Étanchéité",
+          "en": "Water resistance"
+        },
+        "value": "300 m"
+      },
+      {
+        "key": {
+          "fr": "Garantie Rolex",
+          "en": "Rolex warranty"
+        },
+        "value": {
+          "fr": "Juin 2031",
+          "en": "June 2031"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "vacheron-constantin-patrimony-92240",
+    "brand": "Vacheron Constantin",
+    "model": "Patrimony",
+    "reference": "Patrimony",
+    "year": {
+      "fr": "Circa années 1990",
+      "en": "Circa 1990s"
+    },
+    "condition": {
+      "fr": "Excellent",
+      "en": "Excellent"
+    },
+    "price": "7 200 €",
+    "image": "/montre/constanzer/WhatsApp%20Image%202026-06-02%20at%2011.44.45.jpeg",
+    "images": [
+      "/montre/constanzer/WhatsApp%20Image%202026-06-02%20at%2011.44.45.jpeg",
+      "/montre/constanzer/2.jpeg"
+    ],
+    "intro": {
+      "fr": "Issue de la collection Les Essentielles, la référence 92240 illustre l'approche la plus classique de Vacheron Constantin. Son boîtier en or jaune 18 carats, son cadran à petite seconde et son mouvement à remontage manuel en font une montre fidèle aux grands codes de l'horlogerie genevoise.",
+      "en": "From the Les Essentielles collection, the 92240 reference illustrates Vacheron Constantin's most classical approach. Its 18-carat yellow gold case, small seconds dial and manual-winding movement make it a watch faithful to the great codes of Genevan watchmaking."
+    },
+    "description": {
+      "fr": "Une référence discrète, peu commune sur le marché, appréciée pour ses proportions équilibrées et sa sobriété.",
+      "en": "A discreet reference, uncommon on the market, valued for its balanced proportions and sobriety."
+    },
+    "specs": [
+      {
+        "key": {
+          "fr": "Marque",
+          "en": "Brand"
+        },
+        "value": "Vacheron Constantin"
+      },
+      {
+        "key": {
+          "fr": "Modèle",
+          "en": "Model"
+        },
+        "value": "Patrimony"
+      },
+      {
+        "key": {
+          "fr": "Référence",
+          "en": "Reference"
+        },
+        "value": "92240/000J"
+      },
+      {
+        "key": {
+          "fr": "Circa",
+          "en": "Circa"
+        },
+        "value": {
+          "fr": "Années 1990",
+          "en": "1990s"
+        }
+      },
+      {
+        "key": {
+          "fr": "Boîtier",
+          "en": "Case"
+        },
+        "value": {
+          "fr": "Or jaune 18 carats",
+          "en": "18-carat yellow gold"
+        }
+      },
+      {
+        "key": {
+          "fr": "Diamètre",
+          "en": "Diameter"
+        },
+        "value": "32,5 mm"
+      },
+      {
+        "key": {
+          "fr": "Mouvement",
+          "en": "Movement"
+        },
+        "value": {
+          "fr": "Remontage manuel",
+          "en": "Manual winding"
+        }
+      },
+      {
+        "key": {
+          "fr": "Calibre",
+          "en": "Calibre"
+        },
+        "value": "1014/1"
+      },
+      {
+        "key": {
+          "fr": "Cadran",
+          "en": "Dial"
+        },
+        "value": {
+          "fr": "Blanc, petite seconde",
+          "en": "White, small seconds"
+        }
+      },
+      {
+        "key": {
+          "fr": "Verre",
+          "en": "Crystal"
+        },
+        "value": {
+          "fr": "Saphir",
+          "en": "Sapphire"
+        }
+      },
+      {
+        "key": {
+          "fr": "Bracelet",
+          "en": "Bracelet"
+        },
+        "value": {
+          "fr": "Cuir",
+          "en": "Leather"
+        }
+      },
+      {
+        "key": {
+          "fr": "Boucle",
+          "en": "Buckle"
+        },
+        "value": {
+          "fr": "Ardillon en or jaune 18 carats",
+          "en": "18-carat yellow gold pin buckle"
+        }
+      },
+      {
+        "key": {
+          "fr": "Étanchéité",
+          "en": "Water resistance"
+        },
+        "value": "30 m"
+      },
+      {
+        "key": {
+          "fr": "Garantie",
+          "en": "Warranty"
+        },
+        "value": {
+          "fr": "6 mois · maison 2121",
+          "en": "6 months · 2121 maison"
+        }
+      }
+    ]
   },
   {
     "slug": "piaget-mini-polo-861-c701",
@@ -390,7 +799,188 @@
           "en": "6 months · 2121 maison"
         }
       }
-    ]
+    ],
+    "reserved": true
+  },
+  {
+    "slug": "rolex-datejust-41-126334",
+    "brand": "Rolex",
+    "model": "Datejust 41 126334",
+    "reference": "Datejust 41 126334",
+    "year": "08/2026",
+    "condition": {
+      "fr": "Neuve, jamais portée",
+      "en": "New, never worn"
+    },
+    "price": "12 100 €",
+    "image": "/montre/europa3/1.jpeg",
+    "images": [
+      "/montre/europa3/1.jpeg",
+      "/montre/europa3/2.jpeg",
+      "/montre/europa3/3.jpeg",
+      "/montre/europa3/4.jpeg",
+      "/montre/europa3/5.jpeg",
+      "/montre/europa3/6.jpeg",
+      "/montre/europa3/7.jpeg",
+      "/montre/europa3/8.jpeg",
+      "/montre/europa3/9.jpeg"
+    ],
+    "intro": {
+      "fr": "Cette Rolex Datejust 41, neuve et jamais portée, se distingue par son cadran rhodium associé au bracelet Oyster en acier. Son boîtier de 41 mm offre une présence contemporaine au poignet tout en conservant les codes classiques de la collection Datejust.",
+      "en": "This Rolex Datejust 41, new and never worn, stands out through its rhodium dial paired with the steel Oyster bracelet. Its 41 mm case offers a contemporary presence on the wrist while retaining the classic codes of the Datejust collection."
+    },
+    "description": {
+      "fr": "Le cadran rhodium présente des nuances allant du gris argenté au gris foncé selon la lumière. Son bracelet Oyster à trois maillons apporte une dimension plus sportive à l'ensemble, tout en assurant confort et polyvalence. Une configuration sobre et équilibrée, adaptée aussi bien à un usage quotidien qu'à des occasions plus habillées.",
+      "en": "The rhodium dial shifts from silvered grey to dark grey depending on the light. Its three-link Oyster bracelet brings a sportier dimension to the whole, while ensuring comfort and versatility. A sober, balanced configuration, suited both to daily wear and to more formal occasions."
+    },
+    "specs": [
+      {
+        "key": {
+          "fr": "Maison",
+          "en": "Maison"
+        },
+        "value": "Rolex"
+      },
+      {
+        "key": {
+          "fr": "Modèle",
+          "en": "Model"
+        },
+        "value": "Datejust 41"
+      },
+      {
+        "key": {
+          "fr": "Référence",
+          "en": "Reference"
+        },
+        "value": "126334"
+      },
+      {
+        "key": {
+          "fr": "État",
+          "en": "Condition"
+        },
+        "value": {
+          "fr": "Neuve, jamais portée",
+          "en": "New, never worn"
+        }
+      },
+      {
+        "key": {
+          "fr": "Boîtier",
+          "en": "Case"
+        },
+        "value": {
+          "fr": "Acier Oystersteel",
+          "en": "Oystersteel"
+        }
+      },
+      {
+        "key": {
+          "fr": "Diamètre",
+          "en": "Diameter"
+        },
+        "value": "41 mm"
+      },
+      {
+        "key": {
+          "fr": "Lunette",
+          "en": "Bezel"
+        },
+        "value": {
+          "fr": "Cannelée, or gris 18 carats",
+          "en": "Fluted, 18-carat white gold"
+        }
+      },
+      {
+        "key": {
+          "fr": "Mouvement",
+          "en": "Movement"
+        },
+        "value": {
+          "fr": "Automatique, calibre Rolex 3235",
+          "en": "Automatic, Rolex calibre 3235"
+        }
+      },
+      {
+        "key": {
+          "fr": "Réserve de marche",
+          "en": "Power reserve"
+        },
+        "value": {
+          "fr": "Environ 70 heures",
+          "en": "Approximately 70 hours"
+        }
+      },
+      {
+        "key": {
+          "fr": "Cadran",
+          "en": "Dial"
+        },
+        "value": {
+          "fr": "Rhodium (gris)",
+          "en": "Rhodium (grey)"
+        }
+      },
+      {
+        "key": {
+          "fr": "Verre",
+          "en": "Crystal"
+        },
+        "value": {
+          "fr": "Saphir avec loupe Cyclope",
+          "en": "Sapphire with Cyclops lens"
+        }
+      },
+      {
+        "key": {
+          "fr": "Fonctions",
+          "en": "Functions"
+        },
+        "value": {
+          "fr": "Heures, minutes, secondes, date",
+          "en": "Hours, minutes, seconds, date"
+        }
+      },
+      {
+        "key": {
+          "fr": "Bracelet",
+          "en": "Bracelet"
+        },
+        "value": {
+          "fr": "Oyster en acier, trois maillons",
+          "en": "Steel Oyster, three-link"
+        }
+      },
+      {
+        "key": {
+          "fr": "Fermoir",
+          "en": "Clasp"
+        },
+        "value": {
+          "fr": "Oysterclasp avec rallonge Easylink de 5 mm",
+          "en": "Oysterclasp with 5 mm Easylink extension"
+        }
+      },
+      {
+        "key": {
+          "fr": "Étanchéité",
+          "en": "Water resistance"
+        },
+        "value": "100 m"
+      },
+      {
+        "key": {
+          "fr": "Certification",
+          "en": "Certification"
+        },
+        "value": {
+          "fr": "Chronomètre Superlatif Rolex",
+          "en": "Rolex Superlative Chronometer"
+        }
+      }
+    ],
+    "reserved": true
   },
   {
     "slug": "breguet-marine-3400ba",
@@ -557,6 +1147,23 @@
       }
     ],
     "reserved": true
+  },
+  {
+    "slug": "rolex-31mm-candy-pink",
+    "brand": "Rolex ",
+    "model": "31mm Candy Pink",
+    "reference": "277200",
+    "year": "2026",
+    "condition": "Neuf ",
+    "price": "8600€",
+    "image": "/montre/ajout-mw4vku5g/img_0112.jpg",
+    "images": [
+      "/montre/ajout-mw4vku5g/img_0112.jpg"
+    ],
+    "intro": "",
+    "description": "",
+    "specs": [],
+    "sold": true
   },
   {
     "slug": "vacheron-constantin-historiques-222-4200h",
@@ -752,127 +1359,6 @@
       }
     ],
     "sold": true
-  },
-  {
-    "slug": "cartier-mini-baignoire-casque-dor-2369",
-    "brand": "Cartier",
-    "model": "Mini Baignoire Casque d'Or",
-    "reference": "Mini Baignoire Casque d'Or",
-    "year": {
-      "fr": "",
-      "en": ""
-    },
-    "condition": {
-      "fr": "",
-      "en": ""
-    },
-    "price": "14 200 €",
-    "image": "/montre/europa/1.jpeg",
-    "images": [
-      "/montre/europa/1.jpeg",
-      "/montre/europa/2.jpeg",
-      "/montre/europa/3.jpeg",
-      "/montre/europa/4.jpeg",
-      "/montre/europa/5.jpeg"
-    ],
-    "intro": {
-      "fr": "Cette Cartier Mini Baignoire référence 2369 se distingue par sa réalisation intégrale en or blanc 18 carats, une configuration moins courante que les versions en or jaune. Son bracelet intégré, dit « Casque d'Or », prolonge les lignes ovales du boîtier de 18 mm et donne à cette pièce une véritable dimension joaillière.",
-      "en": "This Cartier Mini Baignoire reference 2369 stands apart through its execution entirely in 18-carat white gold, a less common configuration than the yellow gold versions. Its integrated bracelet, known as \"Casque d'Or\", extends the oval lines of the 18 mm case and gives the piece a genuinely jewellery-like dimension."
-    },
-    "description": {
-      "fr": "Le cadran blanc à chiffres romains est accompagné des traditionnelles aiguilles en acier bleui de Cartier. Équipée d'un mouvement à quartz, cette Mini Baignoire illustre l'approche de Cartier, où la montre se porte autant comme un bijou que comme un instrument de mesure du temps.",
-      "en": "The white dial with Roman numerals is paired with Cartier's traditional blued steel hands. Fitted with a quartz movement, this Mini Baignoire illustrates Cartier's approach, where a watch is worn as much as a piece of jewellery as an instrument for measuring time."
-    },
-    "specs": [
-      {
-        "key": {
-          "fr": "Maison",
-          "en": "Maison"
-        },
-        "value": "Cartier"
-      },
-      {
-        "key": {
-          "fr": "Modèle",
-          "en": "Model"
-        },
-        "value": "Mini Baignoire"
-      },
-      {
-        "key": {
-          "fr": "Référence",
-          "en": "Reference"
-        },
-        "value": "2369"
-      },
-      {
-        "key": {
-          "fr": "Boîtier",
-          "en": "Case"
-        },
-        "value": {
-          "fr": "Or blanc 18 carats",
-          "en": "18-carat white gold"
-        }
-      },
-      {
-        "key": {
-          "fr": "Dimensions boîtier",
-          "en": "Case dimensions"
-        },
-        "value": "18 × 25 mm"
-      },
-      {
-        "key": {
-          "fr": "Mouvement",
-          "en": "Movement"
-        },
-        "value": {
-          "fr": "Quartz",
-          "en": "Quartz"
-        }
-      },
-      {
-        "key": {
-          "fr": "Cadran",
-          "en": "Dial"
-        },
-        "value": {
-          "fr": "Blanc, chiffres romains",
-          "en": "White, Roman numerals"
-        }
-      },
-      {
-        "key": {
-          "fr": "Aiguilles",
-          "en": "Hands"
-        },
-        "value": {
-          "fr": "Acier bleui",
-          "en": "Blued steel"
-        }
-      },
-      {
-        "key": {
-          "fr": "Bracelet",
-          "en": "Bracelet"
-        },
-        "value": {
-          "fr": "Intégré en or blanc 18 carats, dit « Casque d'Or »",
-          "en": "Integrated 18-carat white gold, known as \"Casque d'Or\""
-        }
-      },
-      {
-        "key": {
-          "fr": "Fermoir",
-          "en": "Clasp"
-        },
-        "value": {
-          "fr": "Déployant dissimulé",
-          "en": "Concealed deployant"
-        }
-      }
-    ]
   },
   {
     "slug": "cartier-santos-dumont-ultra-plate-1576",
@@ -2765,158 +3251,6 @@
     ]
   },
   {
-    "slug": "vacheron-constantin-patrimony-92240",
-    "brand": "Vacheron Constantin",
-    "model": "Patrimony",
-    "reference": "Patrimony",
-    "year": {
-      "fr": "Circa années 1990",
-      "en": "Circa 1990s"
-    },
-    "condition": {
-      "fr": "Excellent",
-      "en": "Excellent"
-    },
-    "price": "7 200 €",
-    "image": "/montre/constanzer/WhatsApp%20Image%202026-06-02%20at%2011.44.45.jpeg",
-    "images": [
-      "/montre/constanzer/WhatsApp%20Image%202026-06-02%20at%2011.44.45.jpeg",
-      "/montre/constanzer/2.jpeg"
-    ],
-    "intro": {
-      "fr": "Issue de la collection Les Essentielles, la référence 92240 illustre l'approche la plus classique de Vacheron Constantin. Son boîtier en or jaune 18 carats, son cadran à petite seconde et son mouvement à remontage manuel en font une montre fidèle aux grands codes de l'horlogerie genevoise.",
-      "en": "From the Les Essentielles collection, the 92240 reference illustrates Vacheron Constantin's most classical approach. Its 18-carat yellow gold case, small seconds dial and manual-winding movement make it a watch faithful to the great codes of Genevan watchmaking."
-    },
-    "description": {
-      "fr": "Une référence discrète, peu commune sur le marché, appréciée pour ses proportions équilibrées et sa sobriété.",
-      "en": "A discreet reference, uncommon on the market, valued for its balanced proportions and sobriety."
-    },
-    "specs": [
-      {
-        "key": {
-          "fr": "Marque",
-          "en": "Brand"
-        },
-        "value": "Vacheron Constantin"
-      },
-      {
-        "key": {
-          "fr": "Modèle",
-          "en": "Model"
-        },
-        "value": "Patrimony"
-      },
-      {
-        "key": {
-          "fr": "Référence",
-          "en": "Reference"
-        },
-        "value": "92240/000J"
-      },
-      {
-        "key": {
-          "fr": "Circa",
-          "en": "Circa"
-        },
-        "value": {
-          "fr": "Années 1990",
-          "en": "1990s"
-        }
-      },
-      {
-        "key": {
-          "fr": "Boîtier",
-          "en": "Case"
-        },
-        "value": {
-          "fr": "Or jaune 18 carats",
-          "en": "18-carat yellow gold"
-        }
-      },
-      {
-        "key": {
-          "fr": "Diamètre",
-          "en": "Diameter"
-        },
-        "value": "32,5 mm"
-      },
-      {
-        "key": {
-          "fr": "Mouvement",
-          "en": "Movement"
-        },
-        "value": {
-          "fr": "Remontage manuel",
-          "en": "Manual winding"
-        }
-      },
-      {
-        "key": {
-          "fr": "Calibre",
-          "en": "Calibre"
-        },
-        "value": "1014/1"
-      },
-      {
-        "key": {
-          "fr": "Cadran",
-          "en": "Dial"
-        },
-        "value": {
-          "fr": "Blanc, petite seconde",
-          "en": "White, small seconds"
-        }
-      },
-      {
-        "key": {
-          "fr": "Verre",
-          "en": "Crystal"
-        },
-        "value": {
-          "fr": "Saphir",
-          "en": "Sapphire"
-        }
-      },
-      {
-        "key": {
-          "fr": "Bracelet",
-          "en": "Bracelet"
-        },
-        "value": {
-          "fr": "Cuir",
-          "en": "Leather"
-        }
-      },
-      {
-        "key": {
-          "fr": "Boucle",
-          "en": "Buckle"
-        },
-        "value": {
-          "fr": "Ardillon en or jaune 18 carats",
-          "en": "18-carat yellow gold pin buckle"
-        }
-      },
-      {
-        "key": {
-          "fr": "Étanchéité",
-          "en": "Water resistance"
-        },
-        "value": "30 m"
-      },
-      {
-        "key": {
-          "fr": "Garantie",
-          "en": "Warranty"
-        },
-        "value": {
-          "fr": "6 mois · maison 2121",
-          "en": "6 months · 2121 maison"
-        }
-      }
-    ]
-  },
-  {
     "slug": "breguet-classique-triple-calendrier-serpentine-3047ba",
     "brand": "Breguet",
     "model": "Serpentine 3047BA",
@@ -4690,339 +5024,6 @@
       }
     ],
     "sold": true
-  },
-  {
-    "slug": "rolex-datejust-41-126334",
-    "brand": "Rolex",
-    "model": "Datejust 41 126334",
-    "reference": "Datejust 41 126334",
-    "year": "08/2026",
-    "condition": {
-      "fr": "Neuve, jamais portée",
-      "en": "New, never worn"
-    },
-    "price": "12 100 €",
-    "image": "/montre/europa3/1.jpeg",
-    "images": [
-      "/montre/europa3/1.jpeg",
-      "/montre/europa3/2.jpeg",
-      "/montre/europa3/3.jpeg",
-      "/montre/europa3/4.jpeg",
-      "/montre/europa3/5.jpeg",
-      "/montre/europa3/6.jpeg",
-      "/montre/europa3/7.jpeg",
-      "/montre/europa3/8.jpeg",
-      "/montre/europa3/9.jpeg"
-    ],
-    "intro": {
-      "fr": "Cette Rolex Datejust 41, neuve et jamais portée, se distingue par son cadran rhodium associé au bracelet Oyster en acier. Son boîtier de 41 mm offre une présence contemporaine au poignet tout en conservant les codes classiques de la collection Datejust.",
-      "en": "This Rolex Datejust 41, new and never worn, stands out through its rhodium dial paired with the steel Oyster bracelet. Its 41 mm case offers a contemporary presence on the wrist while retaining the classic codes of the Datejust collection."
-    },
-    "description": {
-      "fr": "Le cadran rhodium présente des nuances allant du gris argenté au gris foncé selon la lumière. Son bracelet Oyster à trois maillons apporte une dimension plus sportive à l'ensemble, tout en assurant confort et polyvalence. Une configuration sobre et équilibrée, adaptée aussi bien à un usage quotidien qu'à des occasions plus habillées.",
-      "en": "The rhodium dial shifts from silvered grey to dark grey depending on the light. Its three-link Oyster bracelet brings a sportier dimension to the whole, while ensuring comfort and versatility. A sober, balanced configuration, suited both to daily wear and to more formal occasions."
-    },
-    "specs": [
-      {
-        "key": {
-          "fr": "Maison",
-          "en": "Maison"
-        },
-        "value": "Rolex"
-      },
-      {
-        "key": {
-          "fr": "Modèle",
-          "en": "Model"
-        },
-        "value": "Datejust 41"
-      },
-      {
-        "key": {
-          "fr": "Référence",
-          "en": "Reference"
-        },
-        "value": "126334"
-      },
-      {
-        "key": {
-          "fr": "État",
-          "en": "Condition"
-        },
-        "value": {
-          "fr": "Neuve, jamais portée",
-          "en": "New, never worn"
-        }
-      },
-      {
-        "key": {
-          "fr": "Boîtier",
-          "en": "Case"
-        },
-        "value": {
-          "fr": "Acier Oystersteel",
-          "en": "Oystersteel"
-        }
-      },
-      {
-        "key": {
-          "fr": "Diamètre",
-          "en": "Diameter"
-        },
-        "value": "41 mm"
-      },
-      {
-        "key": {
-          "fr": "Lunette",
-          "en": "Bezel"
-        },
-        "value": {
-          "fr": "Cannelée, or gris 18 carats",
-          "en": "Fluted, 18-carat white gold"
-        }
-      },
-      {
-        "key": {
-          "fr": "Mouvement",
-          "en": "Movement"
-        },
-        "value": {
-          "fr": "Automatique, calibre Rolex 3235",
-          "en": "Automatic, Rolex calibre 3235"
-        }
-      },
-      {
-        "key": {
-          "fr": "Réserve de marche",
-          "en": "Power reserve"
-        },
-        "value": {
-          "fr": "Environ 70 heures",
-          "en": "Approximately 70 hours"
-        }
-      },
-      {
-        "key": {
-          "fr": "Cadran",
-          "en": "Dial"
-        },
-        "value": {
-          "fr": "Rhodium (gris)",
-          "en": "Rhodium (grey)"
-        }
-      },
-      {
-        "key": {
-          "fr": "Verre",
-          "en": "Crystal"
-        },
-        "value": {
-          "fr": "Saphir avec loupe Cyclope",
-          "en": "Sapphire with Cyclops lens"
-        }
-      },
-      {
-        "key": {
-          "fr": "Fonctions",
-          "en": "Functions"
-        },
-        "value": {
-          "fr": "Heures, minutes, secondes, date",
-          "en": "Hours, minutes, seconds, date"
-        }
-      },
-      {
-        "key": {
-          "fr": "Bracelet",
-          "en": "Bracelet"
-        },
-        "value": {
-          "fr": "Oyster en acier, trois maillons",
-          "en": "Steel Oyster, three-link"
-        }
-      },
-      {
-        "key": {
-          "fr": "Fermoir",
-          "en": "Clasp"
-        },
-        "value": {
-          "fr": "Oysterclasp avec rallonge Easylink de 5 mm",
-          "en": "Oysterclasp with 5 mm Easylink extension"
-        }
-      },
-      {
-        "key": {
-          "fr": "Étanchéité",
-          "en": "Water resistance"
-        },
-        "value": "100 m"
-      },
-      {
-        "key": {
-          "fr": "Certification",
-          "en": "Certification"
-        },
-        "value": {
-          "fr": "Chronomètre Superlatif Rolex",
-          "en": "Rolex Superlative Chronometer"
-        }
-      }
-    ],
-    "reserved": true
-  },
-  {
-    "slug": "rolex-submariner-124060",
-    "brand": "Rolex",
-    "model": "Submariner 124060",
-    "reference": "Submariner 124060",
-    "year": {
-      "fr": "Juin 2026",
-      "en": "June 2026"
-    },
-    "condition": {
-      "fr": "",
-      "en": ""
-    },
-    "price": "12 200 €",
-    "image": "/montre/twins/5.jpeg",
-    "images": [
-      "/montre/twins/5.jpeg",
-      "/montre/twins/1.jpeg",
-      "/montre/twins/2.jpeg",
-      "/montre/twins/3.jpeg",
-      "/montre/twins/4.jpeg",
-      "/montre/twins/6.jpeg",
-      "/montre/twins/7.jpeg"
-    ],
-    "intro": {
-      "fr": "Introduite en 2020, la Rolex Submariner 124060 représente la dernière génération de la Submariner sans date. Elle se distingue de la précédente référence 114060 par un boîtier porté à 41 mm, des cornes affinées et un bracelet Oyster aux proportions retravaillées. Elle conserve son cadran noir sans date, ses index Chromalight et sa lunette tournante en céramique Cerachrom noire.",
-      "en": "Introduced in 2020, the Rolex Submariner 124060 represents the latest generation of the no-date Submariner. It differs from the previous 114060 reference with a case taken to 41 mm, slimmer lugs and an Oyster bracelet of reworked proportions. It retains its black no-date dial, Chromalight indexes and black Cerachrom ceramic rotating bezel."
-    },
-    "description": {
-      "fr": "Cette génération accueille également le calibre manufacture 3230, équipé de l'échappement Chronergy, offrant une réserve de marche portée à 70 heures. Un ensemble d'évolutions techniques et esthétiques qui modernise la Submariner tout en préservant les codes historiques du modèle. Exemplaire daté de juin 2026, sous garantie internationale Rolex jusqu'en juin 2031.",
-      "en": "This generation also houses the in-house calibre 3230, fitted with the Chronergy escapement, offering a power reserve extended to 70 hours. A set of technical and aesthetic evolutions that modernises the Submariner while preserving the model's historical codes. This example is dated June 2026, under Rolex international warranty until June 2031."
-    },
-    "specs": [
-      {
-        "key": {
-          "fr": "Maison",
-          "en": "Maison"
-        },
-        "value": "Rolex"
-      },
-      {
-        "key": {
-          "fr": "Modèle",
-          "en": "Model"
-        },
-        "value": "Submariner"
-      },
-      {
-        "key": {
-          "fr": "Référence",
-          "en": "Reference"
-        },
-        "value": "124060"
-      },
-      {
-        "key": {
-          "fr": "Date",
-          "en": "Date"
-        },
-        "value": {
-          "fr": "Juin 2026",
-          "en": "June 2026"
-        }
-      },
-      {
-        "key": {
-          "fr": "Boîtier",
-          "en": "Case"
-        },
-        "value": {
-          "fr": "Acier Oystersteel, 41 mm",
-          "en": "Oystersteel, 41 mm"
-        }
-      },
-      {
-        "key": {
-          "fr": "Cadran",
-          "en": "Dial"
-        },
-        "value": {
-          "fr": "Noir, index Chromalight",
-          "en": "Black, Chromalight indexes"
-        }
-      },
-      {
-        "key": {
-          "fr": "Lunette",
-          "en": "Bezel"
-        },
-        "value": {
-          "fr": "Tournante unidirectionnelle, Cerachrom noire",
-          "en": "Unidirectional rotating, black Cerachrom"
-        }
-      },
-      {
-        "key": {
-          "fr": "Mouvement",
-          "en": "Movement"
-        },
-        "value": {
-          "fr": "Automatique, calibre Rolex 3230",
-          "en": "Automatic, Rolex calibre 3230"
-        }
-      },
-      {
-        "key": {
-          "fr": "Réserve de marche",
-          "en": "Power reserve"
-        },
-        "value": {
-          "fr": "70 heures",
-          "en": "70 hours"
-        }
-      },
-      {
-        "key": {
-          "fr": "Bracelet",
-          "en": "Bracelet"
-        },
-        "value": {
-          "fr": "Oyster en acier, fermoir Oysterlock avec extension Glidelock",
-          "en": "Steel Oyster, Oysterlock clasp with Glidelock extension"
-        }
-      },
-      {
-        "key": {
-          "fr": "Verre",
-          "en": "Crystal"
-        },
-        "value": {
-          "fr": "Saphir",
-          "en": "Sapphire"
-        }
-      },
-      {
-        "key": {
-          "fr": "Étanchéité",
-          "en": "Water resistance"
-        },
-        "value": "300 m"
-      },
-      {
-        "key": {
-          "fr": "Garantie Rolex",
-          "en": "Rolex warranty"
-        },
-        "value": {
-          "fr": "Juin 2031",
-          "en": "June 2031"
-        }
-      }
-    ]
   },
   {
     "slug": "piaget-mini-cuff-15201-c626",
